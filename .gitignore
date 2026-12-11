@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+.env
+# Dataset and generated artifacts stay local.
+data/raw/VIVAE/*.zip
+data/raw/VIVAE/VIVAE-1/
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/logmel/.gitkeep
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
