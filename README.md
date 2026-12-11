@@ -1,4 +1,4 @@
-# SilentCare AI — audio classifier scaffold
+# Non-Verbal-Distress-Predictor — audio classifier scaffold
 
 Educational, isolated audio-model branch for classifying VIVAE vocalisation categories: `achievement`, `anger`, `fear`, `pain`, `pleasure`, and `surprise`. This is not a medical diagnostic system or a reliable detector of clinical state.
 
